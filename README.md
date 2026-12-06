@@ -1,32 +1,29 @@
 # Pong Game
-
-A classic two-player Pong game built using HTML, CSS, and JavaScript.
+Recreation of pong game orginally made using pygame as a beginner project...then having switched to html,java and css to expand accesibility.
 
 ## Play Online
 
-[Play Pong Game](https://adyaa2102-hue.github.io/pong-game/)
+Play Pong Game -> (https://adyaa2102-hue.github.io/pong-game/)
 
 ## Features
 
-- Classic Pong gameplay
-- Two-player mode
-- Smooth ball movement
-- Paddle collision detection
-- Score tracking
-- First player to reach 5 points wins
-- Restart button
-- No installation required
+-Recreation of the classic pong game
+-Requires no installation
+-Playable in web
+-Made using Java,css and html
+-Two Player Game
+-Never Boring ;)
 
 ## Controls
 
 | Player | Move Up | Move Down |
-|---|---|---|
+
 | Player 1 | W | S |
 | Player 2 | Up Arrow | Down Arrow |
 
 ## Run Locally
 
-1. Clone this repository:
+1. clone this repository:
 
    ```bash
    git clone https://github.com/adyaa2102-hue/pong-game.git
@@ -49,6 +46,9 @@ pong-game/
 ├── index.html
 └── README.md
 ```
+
+## AI Usage
+i have used AI in this project(😔)..for guidance while figuring out alternatives during switching the code from pygame to html,css and java.Also used it to cross-check the final code before wrapping up.
 
 ## Author
 
