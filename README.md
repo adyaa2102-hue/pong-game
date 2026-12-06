@@ -1,5 +1,5 @@
 # Pong Game
-Recreation of pong game orginally made using pygame as a beginner project...then having switched to html,java and css to expand accesibility.
+Recreation of pong game orginally made using pygame as a beginner project, then having switched to html,java and css.
 
 ## Play Online
 
