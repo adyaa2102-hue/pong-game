@@ -48,7 +48,7 @@ pong-game/
 ```
 
 ## AI Usage
-i have used AI in this project(😔)..for guidance while figuring out alternatives during switching the code from pygame to html,css and java.Also used it to cross-check the final code before wrapping up.
+i have used AI in this project(😔)..for guidance while checking out alternatives before switching the code from pygame to html,css and java.Also used it to cross-check the final code before wrapping up.
 
 ## Author
 
